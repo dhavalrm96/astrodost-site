@@ -31,6 +31,9 @@ h1 em, h2 em { color: #c99a43; font-weight: 500; }
 .button span[aria-hidden] { font-size: 1.1rem; line-height: 1; }
 .button-small { min-height: 40px; padding: .55rem 1rem; font-size: .82rem; }
 .button-large { min-height: 56px; padding-inline: 1.6rem; }
+.button-whatsapp { border-color: #25d366; background: #25d366; color: #071331; }
+.button-whatsapp:hover { background: #3be07a; }
+.button-whatsapp svg { width: 1.2em; height: 1.2em; flex: none; }
 .availability-status { display: inline-flex; align-items: center; gap: .5rem; color: #a5813a; font-size: .85rem; font-weight: 800; }
 .availability-status > span { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
 .site-header { position: sticky; top: 0; z-index: 30; background: rgba(7,19,49,.97); border-bottom: 1px solid rgba(255,255,255,.1); backdrop-filter: blur(18px); }
